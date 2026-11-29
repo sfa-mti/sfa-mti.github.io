@@ -13,6 +13,13 @@
     if (!window.location.hash) {
       window.history.replaceState(null, '', '#m5');
     }
+    window.addEventListener('load', function () {
+      if (window.location.hash === '#m5') {
+        window.requestAnimationFrame(function () {
+          document.getElementById('m5').scrollIntoView({ behavior: 'instant' });
+        });
+      }
+    }, { once: true });
   </script>
   <style>
     :root {
@@ -2234,6 +2241,10 @@
     /* END M4 CSS */
 
     /* START M5 CSS */
+    #m5 {
+      scroll-margin-top: 0;
+    }
+
     #m5 h2 {
       font: 400 clamp(38px, 4vw, 60px)/1.08 Georgia, serif;
       letter-spacing: -1.8px;
@@ -2246,20 +2257,36 @@
     }
 
     .m5-shot {
-      margin-top: 16px;
+      margin: 16px 0 0;
       overflow: hidden;
       border: 1px solid var(--line);
       border-radius: 12px;
       background: var(--white);
     }
 
-    .m5-shot img {
+    #m5-analytics .m2-grid.m2-two > .m2-card,
+    #m5-campaign .m2-grid.m2-two > .m2-card {
+      display: flex;
+      flex-direction: column;
+    }
+
+    #m5-analytics .m2-grid.m2-two .m5-shot,
+    #m5-campaign .m2-grid.m2-two .m5-shot {
+      margin-top: auto;
+    }
+
+    .m5-shot img,
+    .m5-shot video {
       width: 100%;
       height: auto;
+      aspect-ratio: 16 / 9;
       display: block;
+      object-fit: contain;
+      background: var(--white);
     }
 
     .m5-shot figcaption {
+      min-height: 60px;
       padding: 10px 14px;
       border-top: 1px solid var(--line);
       background: var(--paper);
@@ -2377,7 +2404,7 @@
           <a href="#m3-validation"><span>03</span> Connection to validation</a>
         </div>
       </details>
-      <details class="nav-group" open>
+      <details class="nav-group">
         <summary><span>M4</span> Validation & Personas</summary>
         <div class="nav-children">
           <a href="#m4"><span>00</span> M4 overview</a>
@@ -2448,7 +2475,7 @@
             <a href="#m3-validation"><span>03</span> Connection to validation</a>
           </div>
         </details>
-        <details class="nav-group" open>
+        <details class="nav-group">
           <summary><span>M4</span> Validation & Personas</summary>
           <div class="nav-children">
             <a href="#m4"><span>00</span> M4 overview</a>
@@ -4794,7 +4821,6 @@
             inspect the top navigation, all four feature cards, and the AI assistant preview before deciding.</p>
           <figure class="m5-shot">
             <video src="assets/m5/posthog-session-replay.mp4" controls muted loop playsinline
-              style="width: 100%; height: auto; display: block;"
               aria-label="PostHog Session Replay video showing a visitor scrolling through the Smart Finance Advisor landing page"></video>
             <figcaption>PostHog Session Replay recording capturing scroll path, cursor hover, and section pauses.
             </figcaption>
