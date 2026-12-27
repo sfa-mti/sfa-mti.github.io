@@ -11,12 +11,12 @@
   <script>
     // Set the initial milestone before layout rendering.
     if (!window.location.hash) {
-      window.history.replaceState(null, '', '#m5');
+      window.history.replaceState(null, '', '#m6');
     }
     window.addEventListener('load', function () {
-      if (window.location.hash === '#m5') {
+      if (window.location.hash === '#m6') {
         window.requestAnimationFrame(function () {
-          document.getElementById('m5').scrollIntoView({ behavior: 'instant' });
+          document.getElementById('m6').scrollIntoView({ behavior: 'instant' });
         });
       }
     }, { once: true });
@@ -2425,9 +2425,19 @@
           <a href="#m5-comparison"><span>04</span> Channel comparison &amp; insights</a>
         </div>
       </details>
+      <details class="nav-group" open>
+        <summary><span>M6</span> Market Research</summary>
+        <div class="nav-children">
+          <a href="#m6"><span>00</span> M6 overview</a>
+          <a href="#m6-market"><span>01</span> Market size</a>
+          <a href="#m6-competitors"><span>02</span> Sub-markets &amp; competitors</a>
+          <a href="#m6-share"><span>03</span> Share in years 1–5</a>
+          <a href="#m6-profit"><span>04</span> Profitability</a>
+        </div>
+      </details>
     </nav>
     <div class="rail-bottom">
-      <span class="status-dot" aria-hidden="true"></span>Updated 17 November 2026
+      <span class="status-dot" aria-hidden="true"></span>Updated 27 December 2026
     </div>
   </aside>
   <header class="mobile-header">
@@ -2494,6 +2504,16 @@
             <a href="#m5-analytics"><span>02</span> PostHog analytics &amp; funnel</a>
             <a href="#m5-campaign"><span>03</span> Distribution &amp; posts</a>
             <a href="#m5-comparison"><span>04</span> Channel comparison &amp; insights</a>
+          </div>
+        </details>
+        <details class="nav-group" open>
+          <summary><span>M6</span> Market Research</summary>
+          <div class="nav-children">
+            <a href="#m6"><span>00</span> M6 overview</a>
+            <a href="#m6-market"><span>01</span> Market size</a>
+            <a href="#m6-competitors"><span>02</span> Sub-markets &amp; competitors</a>
+            <a href="#m6-share"><span>03</span> Share in years 1–5</a>
+            <a href="#m6-profit"><span>04</span> Profitability</a>
           </div>
         </details>
       </nav>
@@ -4136,7 +4156,7 @@
           the live landing page</a></p>
       <figure class="m3-landing-screenshot">
         <img src="assets/m3/landing-page.png"
-          alt="Smart Finance Advisor landing page with its financial overview dashboard" loading="lazy">
+          alt="Smart Finance Advisor landing page with its financial overview dashboard" width="1288" height="768" loading="lazy">
       </figure>
     </section>
 
@@ -4712,7 +4732,7 @@
 
       <figure class="m5-shot">
         <img src="assets/m5/newsletter.png"
-          alt="Smart Finance Advisor landing page lead collection and newsletter signup section" loading="lazy">
+          alt="Smart Finance Advisor landing page lead collection and newsletter signup section" width="1847" height="883" loading="lazy">
         <figcaption>Live lead collection section on smart-finance-advisor-production.vercel.app.</figcaption>
       </figure>
     </section>
@@ -4780,7 +4800,7 @@
           <figure class="m5-shot">
             <img src="assets/m5/posthog-web-analytics.png"
               alt="PostHog Web Analytics summary showing 58 visitors, 140 page views, 68 sessions, 2m 49s duration, and 46% bounce rate"
-              loading="lazy">
+              width="1555" height="166" loading="lazy">
             <figcaption>PostHog Web Analytics summary KPIs across the campaign window.</figcaption>
           </figure>
         </div>
@@ -4795,7 +4815,7 @@
           <figure class="m5-shot">
             <img src="assets/m5/posthog-utm-sources.png"
               alt="PostHog Sources by UTM content table showing visitor and view counts per Reddit community"
-              loading="lazy">
+              width="771" height="352" loading="lazy">
             <figcaption>PostHog breakdown of unique visitors and page views by <code>utm_content</code>.</figcaption>
           </figure>
         </div>
@@ -4809,7 +4829,7 @@
           <figure class="m5-shot">
             <img src="assets/m5/posthog-funnel.png"
               alt="PostHog Product Analytics funnel showing 64 persons at Pageview and 8 persons (12.5%) clicking CTA"
-              loading="lazy">
+              width="679" height="592" loading="lazy">
             <figcaption>PostHog conversion funnel from <code>Pageview</code> (100%) to CTA click (12.5%).</figcaption>
           </figure>
         </div>
@@ -4865,7 +4885,7 @@
           </ul>
           <figure class="m5-shot">
             <img src="assets/m5/post-robursa.jpeg" alt="Screenshot of the Smart Finance Advisor post on r/robursa"
-              loading="lazy">
+              width="794" height="674" loading="lazy">
           </figure>
         </article>
 
@@ -4883,7 +4903,7 @@
           </ul>
           <figure class="m5-shot">
             <img src="assets/m5/post-programare.png" alt="Screenshot of the Smart Finance Advisor post on r/programare"
-              loading="lazy">
+              width="840" height="829" loading="lazy">
           </figure>
         </article>
 
@@ -4903,7 +4923,7 @@
           </ul>
           <figure class="m5-shot">
             <img src="assets/m5/post-rougenz.jpeg" alt="Screenshot of the Smart Finance Advisor post on r/RouGenZ"
-              loading="lazy">
+              width="793" height="759" loading="lazy">
           </figure>
         </article>
 
@@ -4923,7 +4943,7 @@
           </ul>
           <figure class="m5-shot">
             <img src="assets/m5/post-roumanie.jpeg" alt="Screenshot of the Smart Finance Advisor post on r/Roumanie"
-              loading="lazy">
+              width="794" height="787" loading="lazy">
           </figure>
         </article>
       </div>
@@ -5032,6 +5052,388 @@
       </div>
     </section>
     <!-- END M5 -->
+    <!-- START M6 -->
+    <section class="hero m3-hero" id="m6" aria-labelledby="m6-title">
+      <p class="eyebrow">M6 / Market Research</p>
+      <h2 id="m6-title">A real market,<br>but a hard one to earn from.</h2>
+      <p class="intro">About 955,000 young adults in Romania bank online and probably use at least two banks. We looked
+        at who already serves them, what share SFA could reach in five years, and whether that would pay for itself.</p>
+      <div class="hero-footer">
+        <div><strong>Market Research</strong><small>Milestone 6 · 11 January 2027</small></div>
+        <span class="hero-index" aria-hidden="true">M6</span>
+      </div>
+    </section>
+
+    <section class="m2-section" id="m6-market" aria-labelledby="m6-market-title">
+      <div class="section-head"><span class="section-number" aria-hidden="true">01</span>
+        <h2 id="m6-market-title">Market size</h2>
+      </div>
+      <p class="lead">We counted people first and money second. Published estimates of the global personal finance app
+        market for 2025 range from <a href="https://www.researchnester.com/reports/personal-finance-apps-market/8243" target="_blank"
+          rel="noopener noreferrer">$31.7 billion</a> to <a
+          href="https://www.researchandmarkets.com/report/personal-finance-app-market" target="_blank"
+          rel="noopener noreferrer">$165.9 billion</a>, so they say little about Romania.</p>
+      <div class="m2-grid m2-metrics" style="margin-top: 24px;">
+        <div class="m2-card"><span class="m2-stat">5.29M</span>
+          <h3>Bank online</h3>
+          <p class="m2-caption">Residents aged 16–74 who use internet banking.</p>
+        </div>
+        <div class="m2-card"><span class="m2-stat">3.18M</span>
+          <h3>Also use 2+ banks</h3>
+          <p class="m2-caption">Our total market, estimated.</p>
+        </div>
+        <div class="m2-card"><span class="m2-stat">955K</span>
+          <h3>Are aged 20–34</h3>
+          <p class="m2-caption">Our first segment: students with an income and people early in their careers.</p>
+        </div>
+      </div>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Market size calculation" style="margin-top: 24px;">
+        <table class="m2-wide-table">
+          <thead>
+            <tr>
+              <th scope="col">Age group</th>
+              <th scope="col">Residents (2025)</th>
+              <th scope="col">Use internet banking (2026)</th>
+              <th scope="col">Online banking users</th>
+              <th scope="col">With 2+ banks (× 60%)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">20–24</th>
+              <td>1,017,056</td>
+              <td>51.2%</td>
+              <td>521K</td>
+              <td>312K</td>
+            </tr>
+            <tr>
+              <th scope="row">25–29</th>
+              <td>992,052</td>
+              <td>52.4%</td>
+              <td>519K</td>
+              <td>312K</td>
+            </tr>
+            <tr>
+              <th scope="row">30–34</th>
+              <td>1,071,040</td>
+              <td>51.5%*</td>
+              <td>552K</td>
+              <td>331K</td>
+            </tr>
+            <tr>
+              <th scope="row">Segment, 20–34</th>
+              <td>3,080,148</td>
+              <td>51.7%</td>
+              <td>1.59M</td>
+              <td><strong>955K</strong></td>
+            </tr>
+            <tr>
+              <th scope="row">Total, 16–74</th>
+              <td>14,307,094</td>
+              <td>37.0%</td>
+              <td>5.29M</td>
+              <td><strong>3.18M</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="m2-caption">* Rate for ages 25–34. Sources: Eurostat, <a
+          href="https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table" target="_blank"
+          rel="noopener noreferrer">population on 1 January 2025</a> and <a
+          href="https://ec.europa.eu/eurostat/databrowser/view/isoc_ci_ac_i/default/table" target="_blank"
+          rel="noopener noreferrer">internet banking use in 2026</a>; Kearney, <a
+          href="https://hotnews.ro/romanii-si-bancile-suntem-primii-in-ue-la-numarul-banci-la-care-ne-tinem-conturile-dar-schimbam-si-cel-mai-des-banca-cu-care-lucram-arata-un-raport-al-kearney-1853148"
+          target="_blank" rel="noopener noreferrer">about 60% of Romanians have accounts at two or more banks</a>
+        (reported in December 2024).</p>
+      <p style="margin-top:23px"><strong>The market is growing.</strong> Internet banking use in Romania rose from 27.7%
+        in 2024 to 37.0% in 2026. The EU average is 73.7%.</p>
+      <div class="m2-callout m2-caution">
+        <p><strong>Main uncertainty:</strong> the 60% figure covers Romanians in general, and we applied it to young
+          people who bank online. Our questionnaire found 88 of 102 with two or more services, but it was not a
+          representative sample, so we did not use it here.</p>
+      </div>
+    </section>
+
+    <section class="m2-section" id="m6-competitors" aria-labelledby="m6-competitors-title">
+      <div class="section-head"><span class="section-number" aria-hidden="true">02</span>
+        <h2 id="m6-competitors-title">Sub-markets &amp; competitors</h2>
+      </div>
+      <p class="lead">People can already follow their spending in three ways. We found six dedicated apps that matter in
+        Romania, plus the budgeting tools inside banking apps.</p>
+      <div class="m2-grid" style="margin-top: 24px;">
+        <div class="m2-card">
+          <h3>Banking apps</h3>
+          <p>Free and already installed. Revolut alone has <a
+              href="https://www.economica.net/revolut-anunta-planul-pentru-romania-deschide-un-nou-sediu-dupa-ce-a-ajuns-la-5-milioane-de-clienti-persoane-fizice_981338.html"
+              target="_blank" rel="noopener noreferrer">5 million retail clients</a> in Romania. They mostly show the
+            money that passes through that bank.</p>
+        </div>
+        <div class="m2-card">
+          <h3>Automatic trackers</h3>
+          <p>Money in Motion, Wallet and Spendee connect to banks. This is convenient, but users must give a third party
+            access to their accounts.</p>
+        </div>
+        <div class="m2-card">
+          <h3>Manual trackers</h3>
+          <p>CashControl, Monavo and Money Manager rely on typed entries. CashControl Pro also imports statements. No
+            bank access is needed, but there is more work.</p>
+        </div>
+      </div>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Competitor comparison" style="margin-top: 24px;">
+        <table class="m2-wide-table">
+          <thead>
+            <tr>
+              <th scope="col">Competitor</th>
+              <th scope="col">How spending gets in</th>
+              <th scope="col">Price in Romania</th>
+              <th scope="col">Android installs</th>
+              <th scope="col">What it means for SFA</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Money in Motion</th>
+              <td>Bank connection, 17 banks and Revolut</td>
+              <td>Free; automatic import 59.99 RON / 6 months after the first 6</td>
+              <td>100K+</td>
+              <td>Strongest local rival: cheaper and more automatic</td>
+            </tr>
+            <tr>
+              <th scope="row">CashControl</th>
+              <td>Manual; CSV statements in Pro</td>
+              <td>Free / 19.99 RON a month</td>
+              <td>10K+</td>
+              <td>Closest to us, at the same price</td>
+            </tr>
+            <tr>
+              <th scope="row">Wallet</th>
+              <td>Bank connection and manual</td>
+              <td>Free / 27.99 RON a month or 99.99 RON a year</td>
+              <td>10M+ worldwide</td>
+              <td>Mature product, cheap on the annual plan</td>
+            </tr>
+            <tr>
+              <th scope="row">Spendee</th>
+              <td>Bank connection and manual</td>
+              <td>Free / Plus 149.99 RON a year / Premium 29.99 RON a month</td>
+              <td>1M+ worldwide</td>
+              <td>International alternative</td>
+            </tr>
+            <tr>
+              <th scope="row">Monavo</th>
+              <td>Manual, in plain language</td>
+              <td>Free / 14.99 RON a month or 99.99 RON a year</td>
+              <td>Not checked</td>
+              <td>New Romanian app, cheaper than us</td>
+            </tr>
+            <tr>
+              <th scope="row">Money Manager</th>
+              <td>Manual</td>
+              <td>Not checked</td>
+              <td>10M+ worldwide</td>
+              <td>Popular simple tracker</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="m2-caption">Prices and import methods: <a href="https://getmonavo.com/blog-budget-apps-romania.html"
+          target="_blank" rel="noopener noreferrer">comparison by Monavo</a>, updated in October 2026. Monavo is a
+        competitor, so we checked CashControl's price and statement import on <a href="https://cashcontrol.ro/"
+          target="_blank" rel="noopener noreferrer">its own site</a>. Installs: Google Play, 27 December 2026. We have
+        not tested these apps.</p>
+
+      <h3 style="margin-top:32px">Market share</h3>
+      <p>We found no published market shares for budgeting apps in Romania. Installs are the closest public signal: Money
+        in Motion shows at least ten times more than CashControl. Installs are not active users, and the figures for
+        Wallet, Spendee and Money Manager are worldwide.</p>
+
+      <h3 style="margin-top:32px">Where SFA fits</h3>
+      <p>SFA sits between the two groups: less typing than a manual tracker, without access to the bank account. Three
+        things set it apart:</p>
+      <ul class="m2-evidence-list">
+        <li><strong>It reads the PDF statement</strong> from BT, BCR, ING, Raiffeisen and Revolut (RON
+          accounts). According to the comparison
+          above, CashControl accepts only CSV files and asks the user to match the columns.</li>
+        <li><strong>It checks the total.</strong> SFA compares the imported transactions with the balances printed on the
+          statement and leaves out transfers between the user's own accounts.</li>
+        <li><strong>It explains each recommendation</strong> with the amounts and merchants behind it.</li>
+      </ul>
+      <p style="margin-top:14px">There is also an opening: the same comparison reports that BCR stopped showing accounts
+        from other banks in its app on 14 August 2026.</p>
+    </section>
+
+    <section class="m2-section" id="m6-share" aria-labelledby="m6-share-title">
+      <div class="section-head"><span class="section-number" aria-hidden="true">03</span>
+        <h2 id="m6-share-title">Our share in years 1–5</h2>
+      </div>
+      <p class="lead">In our base scenario, SFA reaches 2.5% of the segment by year five and earns about 23,000 RON that
+        year.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Five year forecast" style="margin-top: 24px;">
+        <table class="m2-wide-table">
+          <thead>
+            <tr>
+              <th scope="col">Year</th>
+              <th scope="col">New sign-ups</th>
+              <th scope="col">Total sign-ups</th>
+              <th scope="col">Share of segment</th>
+              <th scope="col">New subscribers</th>
+              <th scope="col">Revenue (RON)</th>
+              <th scope="col">Running costs (RON)</th>
+              <th scope="col">Result before salaries (RON)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">1</th>
+              <td>500</td>
+              <td>500</td>
+              <td>0.05%</td>
+              <td>10</td>
+              <td>1,100</td>
+              <td>6,100</td>
+              <td>−4,900</td>
+            </tr>
+            <tr>
+              <th scope="row">2</th>
+              <td>2,000</td>
+              <td>2,500</td>
+              <td>0.26%</td>
+              <td>40</td>
+              <td>4,600</td>
+              <td>6,300</td>
+              <td>−1,700</td>
+            </tr>
+            <tr>
+              <th scope="row">3</th>
+              <td>4,000</td>
+              <td>6,500</td>
+              <td>0.68%</td>
+              <td>80</td>
+              <td>9,200</td>
+              <td>6,600</td>
+              <td>2,600</td>
+            </tr>
+            <tr>
+              <th scope="row">4</th>
+              <td>7,000</td>
+              <td>13,500</td>
+              <td>1.41%</td>
+              <td>140</td>
+              <td>16,000</td>
+              <td>7,000</td>
+              <td>9,000</td>
+            </tr>
+            <tr>
+              <th scope="row">5</th>
+              <td>10,000</td>
+              <td>23,500</td>
+              <td><strong>2.46%</strong></td>
+              <td>200</td>
+              <td><strong>22,900</strong></td>
+              <td>7,500</td>
+              <td>15,400</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="m2-caption">Rounded to the nearest hundred RON. Total sign-ups are people reached, not active users.</p>
+
+      <h3 style="margin-top:32px">What the numbers rest on</h3>
+      <ul class="m2-evidence-list">
+        <li><strong>Sign-ups are our assumption.</strong> For scale, CashControl's company dates from 2015 and its app
+          shows 10K+ Android installs.</li>
+        <li><strong>2% of sign-ups pay.</strong> The median is 2.1% for freemium apps and 2.0% for Western European
+          developers.</li>
+        <li><strong>A subscriber stays about 5.7 months</strong> and pays about 115 RON in total. This assumes that 10%
+          of monthly subscribers remain after a year; medians range from 6% to 14% by category.</li>
+        <li><strong>Costs are our assumption:</strong> 500 RON a month for hosting and AI, and 1.30 RON per payment in
+          processing fees.</li>
+      </ul>
+      <p class="m2-caption">Conversion and retention: <a
+          href="https://www.revenuecat.com/state-of-subscription-apps/" target="_blank"
+          rel="noopener noreferrer">RevenueCat, State of Subscription Apps 2026</a>. These are mobile app benchmarks;
+        SFA is a web app.</p>
+
+      <h3 style="margin-top:32px">If we are wrong</h3>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Scenario comparison" style="margin-top: 14px;">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Scenario</th>
+              <th scope="col">Sign-ups</th>
+              <th scope="col">Pay</th>
+              <th scope="col">Stay a year</th>
+              <th scope="col">Share, year 5</th>
+              <th scope="col">Revenue, year 5</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Low</th>
+              <td>Half of base</td>
+              <td>1%</td>
+              <td>6%</td>
+              <td>1.23%</td>
+              <td>4,800 RON</td>
+            </tr>
+            <tr>
+              <th scope="row">Base</th>
+              <td>23,500 in total</td>
+              <td>2%</td>
+              <td>10%</td>
+              <td>2.46%</td>
+              <td>22,900 RON</td>
+            </tr>
+            <tr>
+              <th scope="row">High</th>
+              <td>Double the base</td>
+              <td>4.5%</td>
+              <td>25%</td>
+              <td>4.92%</td>
+              <td>164,900 RON</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="m2-section" id="m6-profit" aria-labelledby="m6-profit-title">
+      <div class="section-head"><span class="section-number" aria-hidden="true">04</span>
+        <h2 id="m6-profit-title">Is it profitable?</h2>
+      </div>
+      <p class="lead">It covers its running costs from year three. To also pay salaries, a 19.99 RON monthly plan is not enough.</p>
+      <div class="m2-grid m2-two" style="margin-top: 24px;">
+        <div class="m2-card">
+          <span class="m2-stat">27</span>
+          <h3>subscribers cover the running costs</h3>
+          <p>Each payment leaves 18.69 RON after fees, against 500 RON a month in costs.</p>
+        </div>
+        <div class="m2-card">
+          <span class="m2-stat">562</span>
+          <h3>subscribers also cover one salary</h3>
+          <p>At an assumed total cost of 10,000 RON a month. Because people leave, keeping 562 would take about 4,900 new
+            sign-ups every month.</p>
+        </div>
+      </div>
+      <div class="m2-callout">
+        <p><strong>Conclusion:</strong> the segment is large enough, but free banking apps and cheaper rivals limit what
+          we can charge. The largest gains would come from keeping subscribers longer and from more people choosing to
+          pay. Reaching more visitors would not be enough.</p>
+      </div>
+
+      <h3 style="margin-top:32px">What we would test next</h3>
+      <ol class="m2-steps">
+        <li><strong>An annual plan.</strong> Yearly plans keep a median of 20–40% of subscribers after a year, compared
+          with 6–14% for monthly ones. Wallet and Monavo both charge 99.99 RON a year.</li>
+        <li><strong>Revolut in other currencies.</strong> SFA imports the statement of a RON account. Euro and dollar accounts
+          are not supported yet.</li>
+        <li><strong>Willingness to pay.</strong> The Premium button in the MVP measures interest at 19.99 RON. A click is
+          not a sale, so we report the two separately in M8.</li>
+      </ol>
+      <p class="m2-caption">The forecast leaves out marketing costs, taxes and unpaid development time.</p>
+    </section>
+    <!-- END M6 -->
+
     <footer>
       <span>Smart Finance Advisor · Software Engineering Fiki</span>
       <a href="#overview">Back to overview ↑</a>
