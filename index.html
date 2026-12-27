@@ -11,12 +11,12 @@
   <script>
     // Set the initial milestone before layout rendering.
     if (!window.location.hash) {
-      window.history.replaceState(null, '', '#m6');
+      window.history.replaceState(null, '', '#m7');
     }
     window.addEventListener('load', function () {
-      if (window.location.hash === '#m6') {
+      if (window.location.hash === '#m7') {
         window.requestAnimationFrame(function () {
-          document.getElementById('m6').scrollIntoView({ behavior: 'instant' });
+          document.getElementById('m7').scrollIntoView({ behavior: 'instant' });
         });
       }
     }, { once: true });
@@ -2435,6 +2435,17 @@
           <a href="#m6-profit"><span>04</span> Profitability</a>
         </div>
       </details>
+      <details class="nav-group" open>
+        <summary><span>M7</span> Minimum Viable Product</summary>
+        <div class="nav-children">
+          <a href="#m7"><span>00</span> M7 overview</a>
+          <a href="#m7-product"><span>01</span> What the MVP does</a>
+          <a href="#m7-reasons"><span>02</span> Why each feature</a>
+          <a href="#m7-total"><span>03</span> Core features</a>
+          <a href="#m7-left-out"><span>04</span> What we left out</a>
+          <a href="#m7-tests"><span>05</span> Testing the MVP</a>
+        </div>
+      </details>
     </nav>
     <div class="rail-bottom">
       <span class="status-dot" aria-hidden="true"></span>Updated 27 December 2026
@@ -2514,6 +2525,17 @@
             <a href="#m6-competitors"><span>02</span> Sub-markets &amp; competitors</a>
             <a href="#m6-share"><span>03</span> Share in years 1–5</a>
             <a href="#m6-profit"><span>04</span> Profitability</a>
+          </div>
+        </details>
+        <details class="nav-group" open>
+          <summary><span>M7</span> Minimum Viable Product</summary>
+          <div class="nav-children">
+            <a href="#m7"><span>00</span> M7 overview</a>
+            <a href="#m7-product"><span>01</span> What the MVP does</a>
+            <a href="#m7-reasons"><span>02</span> Why each feature</a>
+            <a href="#m7-total"><span>03</span> Core features</a>
+            <a href="#m7-left-out"><span>04</span> What we left out</a>
+            <a href="#m7-tests"><span>05</span> Testing the MVP</a>
           </div>
         </details>
       </nav>
@@ -5434,6 +5456,300 @@
     </section>
     <!-- END M6 -->
 
+    <!-- START M7 -->
+    <section class="hero m3-hero" id="m7" aria-labelledby="m7-title">
+      <p class="eyebrow">M7 / Minimum Viable Product</p>
+      <h2 id="m7-title">One total you can check,<br>one reason for every tip.</h2>
+      <p class="intro">The MVP turns bank statements into a monthly total, compares it with a budget and explains its
+        recommendations. Each feature answers something we learned in M2 and M4, or lets us test what we still do not
+        know.</p>
+      <div class="hero-footer">
+        <div><strong>Minimum Viable Product</strong><small>Milestone 7 · 11 January 2027</small></div>
+        <span class="hero-index" aria-hidden="true">M7</span>
+      </div>
+    </section>
+
+    <section class="m2-section" id="m7-product" aria-labelledby="m7-product-title">
+      <div class="section-head"><span class="section-number" aria-hidden="true">01</span>
+        <h2 id="m7-product-title">What the MVP does</h2>
+      </div>
+      <p class="lead">A user can go from two bank statements to one monthly total without connecting a bank account.</p>
+      <p><a href="https://smart-finance-advisor-production.vercel.app/" target="_blank" rel="noopener noreferrer">Open
+          the app</a></p>
+      <figure class="m5-shot">
+        <img src="assets/m7/dashboard.png"
+          alt="SFA dashboard for November 2026 with income of 4,800 RON, expenses of 3,254.17 RON and a chart of spending by category"
+          width="1920" height="1200" loading="lazy">
+        <figcaption>One month from two accounts, ING and Revolut. All screenshots in M7 use invented data.</figcaption>
+      </figure>
+      <ol class="m2-steps">
+        <li><strong>Import.</strong> The user uploads a PDF statement from BT, BCR, ING, Raiffeisen or Revolut (RON
+          accounts).</li>
+        <li><strong>Check.</strong> SFA compares the transactions with the balances printed on the statement and reports
+          any difference.</li>
+        <li><strong>Correct.</strong> Money moved between the user's own accounts is left out of the total. The user can
+          change this, and can change any category.</li>
+        <li><strong>Compare.</strong> The user sets one limit for the month, limits for categories, or both.</li>
+        <li><strong>Decide.</strong> Each recommendation shows the amounts and merchants behind it.</li>
+      </ol>
+    </section>
+
+    <section class="m2-section" id="m7-reasons" aria-labelledby="m7-reasons-title">
+      <div class="section-head"><span class="section-number" aria-hidden="true">02</span>
+        <h2 id="m7-reasons-title">Why each feature is included</h2>
+      </div>
+      <p class="lead">A feature entered the MVP only if people had asked for it, the total would be wrong without it, or we
+        needed it to run the next test. Interview numbers refer to the face-to-face interviews in M4.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Reason for each MVP feature"
+        style="margin-top: 24px;">
+        <table class="m2-wide-table">
+          <thead>
+            <tr>
+              <th scope="col">Feature</th>
+              <th scope="col">What we knew</th>
+              <th scope="col">Why it is in the MVP</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Statement import</th>
+              <td>85 of 102 respondents had never tried connecting an account to an external app. The participant in
+                Interview 04 wanted to try SFA with a statement first.</td>
+              <td>People can judge the result before trusting us with access to their bank.</td>
+            </tr>
+            <tr>
+              <th scope="row">Five banks, including Revolut</th>
+              <td>88 of 102 respondents use at least two services. Interview 02 gave a transfer from ING to Revolut as an
+                example.</td>
+              <td>A total that leaves out the second account does not solve the problem.</td>
+            </tr>
+            <tr>
+              <th scope="row">Own transfers left out</th>
+              <td>Interviews 01, 02 and 03 all expected money moved between their own accounts not to count as
+                spending.</td>
+              <td>Without this, the same money would be counted twice.</td>
+            </tr>
+            <tr>
+              <th scope="row">Check against the bank's balance</th>
+              <td>Nobody asked for it directly. M2 concluded that SFA had to prove it can produce a verifiable total.</td>
+              <td>An error should be visible to the user. We will test whether this increases trust.</td>
+            </tr>
+            <tr>
+              <th scope="row">Editable categories</th>
+              <td>Interviews 01, 02 and 03 used category editing or expected it to be easy to find.</td>
+              <td>Automatic categories are sometimes wrong. SFA remembers a correction for the same merchant.</td>
+            </tr>
+            <tr>
+              <th scope="row">One monthly budget</th>
+              <td>Budgets were the main usability problem in M4. Interviews 02 and 03 expected a single limit for the
+                whole month.</td>
+              <td>It answers “how much can I still spend?” without setting up every category.</td>
+            </tr>
+            <tr>
+              <th scope="row">Explained recommendations</th>
+              <td>Interview 03 found the advice too generic. Interview 02 wanted to see where money was being
+                wasted.</td>
+              <td>A user can check a recommendation before following it.</td>
+            </tr>
+            <tr>
+              <th scope="row">Phone layout</th>
+              <td>Interview 04 asked for access from a phone.</td>
+              <td>The web app adapts to small screens, so we do not need a separate mobile app yet.</td>
+            </tr>
+            <tr>
+              <th scope="row">Feedback form</th>
+              <td>We had no way to collect opinions inside the product.</td>
+              <td>Testers can rate SFA from 1 to 5 and leave a comment.</td>
+            </tr>
+            <tr>
+              <th scope="row">Premium button</th>
+              <td>M2 left willingness to pay untested.</td>
+              <td>It measures interest at 19.99 RON a month. No money is taken, and the user is told so.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="m2-section" id="m7-total" aria-labelledby="m7-total-title">
+      <div class="section-head"><span class="section-number" aria-hidden="true">03</span>
+        <h2 id="m7-total-title">The three parts that matter most</h2>
+      </div>
+
+      <h3 style="margin-top:24px">A total the user can verify</h3>
+      <p>In the example below, 1,200 RON moves from ING to Revolut. SFA finds both halves and leaves them out, so the
+        month shows 3,254.17 RON in spending instead of 4,454.17 RON.</p>
+      <figure class="m5-shot">
+        <img src="assets/m7/transactions-transfer.png"
+          alt="Two matching 1,200 RON transactions marked as moved between the user's own accounts" width="1418" height="892" loading="lazy">
+        <figcaption>The label says “Between my accounts, not included in the total”. The user can undo it.</figcaption>
+      </figure>
+      <figure class="m5-shot">
+        <img src="assets/m7/import-checked.png"
+          alt="Import message saying that 13 new transactions were added and that their sum matches the statement balances"
+          width="1920" height="1200" loading="lazy">
+        <figcaption>After an import, SFA says whether the transactions add up to the balances on the
+          statement.</figcaption>
+      </figure>
+
+      <h3 style="margin-top:32px">A budget with one number</h3>
+      <p>The limit and the amount spent are shown separately, because the participant in Interview 01 confused them.
+        Category limits are optional.</p>
+      <figure class="m5-shot">
+        <img src="assets/m7/budgets.png"
+          alt="Budget page with a monthly limit of 3,500 RON, 3,254.17 RON spent and category limits below"
+          width="1920" height="1200" loading="lazy">
+        <figcaption>The monthly limit comes first, followed by the category limits.</figcaption>
+      </figure>
+
+      <h3 style="margin-top:32px">A recommendation with its reason</h3>
+      <p>Fixed rules calculate the recommendations. The AI writes the monthly summary and the short message on the
+        dashboard. If the summary contains an amount that is not in the user's data, SFA rejects it, asks once more, and
+        then falls back to its own calculated text.</p>
+      <figure class="m5-shot">
+        <img src="assets/m7/recommendations.png"
+          alt="Recommendations page where each card has a line explaining why the user sees it" width="1418" height="676" loading="lazy">
+        <figcaption>The line “Why you see this” lists the merchants and amounts behind each recommendation.</figcaption>
+      </figure>
+      <p class="m2-caption">AI features belong to Premium. During the MVP test, every user gets Premium access so we can
+        validate its value before charging.</p>
+    </section>
+
+    <section class="m2-section" id="m7-left-out" aria-labelledby="m7-left-out-title">
+      <div class="section-head"><span class="section-number" aria-hidden="true">04</span>
+        <h2 id="m7-left-out-title">What we left out</h2>
+      </div>
+      <p class="lead">Some of these were requested in interviews. We postponed them because the main question can be tested
+        without them.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Features left out of the MVP"
+        style="margin-top: 24px;">
+        <table class="m2-wide-table">
+          <thead>
+            <tr>
+              <th scope="col">Left out</th>
+              <th scope="col">Who wanted it</th>
+              <th scope="col">Why not now</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Direct bank connection</th>
+              <td>Interviews 02 and 03 preferred it to uploading files</td>
+              <td>It needs an Open Banking provider, brings extra cost and asks for more trust. The app shows it as “coming
+                soon”.</td>
+            </tr>
+            <tr>
+              <th scope="row">Cash expenses</th>
+              <td>Interview 03</td>
+              <td>The MVP tests whether statements alone give a useful total. Cash spending is missing from that
+                total.</td>
+            </tr>
+            <tr>
+              <th scope="row">Custom categories and merchant names</th>
+              <td>Interviews 02 and 03</td>
+              <td>Users can already move a transaction to another category, which is enough to correct the chart.</td>
+            </tr>
+            <tr>
+              <th scope="row">Guided tour</th>
+              <td>Interview 01; useful to Interviews 03 and 04</td>
+              <td>We first want to see where people get stuck in the working app.</td>
+            </tr>
+            <tr>
+              <th scope="row">Budget simulator</th>
+              <td>Our idea from M3</td>
+              <td>It was exploratory, and no interview showed that people need it.</td>
+            </tr>
+            <tr>
+              <th scope="row">Accounts in other currencies</th>
+              <td>Not raised in interviews</td>
+              <td>Adding euros to lei needs exchange rates, and a wrong rate would make the total wrong.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="m2-section" id="m7-tests" aria-labelledby="m7-tests-title">
+      <div class="section-head"><span class="section-number" aria-hidden="true">05</span>
+        <h2 id="m7-tests-title">Testing the MVP</h2>
+      </div>
+
+      <h3 style="margin-top:24px">What we checked ourselves</h3>
+      <ul class="m2-evidence-list">
+        <li><strong>Totals:</strong> real statements from BCR, ING and Revolut matched their printed balances exactly.
+          BT and Raiffeisen matched on sample files.</li>
+        <li><strong>Code:</strong> 96 automated backend tests pass, and they run again after every change.</li>
+        <li><strong>Limit:</strong> we tested Revolut with one real statement, in Romanian and in RON. Other layouts may
+          fail.</li>
+      </ul>
+
+      <h3 style="margin-top:32px">Problems we found and fixed</h3>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Problems found and fixed"
+        style="margin-top: 14px;">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Problem</th>
+              <th scope="col">Change</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Payments from the first and last day of the month were missing from the total</td>
+              <td>Both days are now included</td>
+            </tr>
+            <tr>
+              <td>The AI sometimes wrote amounts that were not in the data</td>
+              <td>Every amount in the summary is checked before the user sees it</td>
+            </tr>
+            <tr>
+              <td>Importing the same statement twice doubled the spending</td>
+              <td>Transactions that were already imported are skipped</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 style="margin-top:32px">User tests</h3>
+      <p><span class="m2-status pending">Planned for 4–8 January 2027</span></p>
+      <p>We will ask 5–8 people from our segment to find their total spending for one month, first with their usual method
+        and then with SFA. They will use invented statements.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="What the user tests measure"
+        style="margin-top: 14px;">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">What we measure</th>
+              <th scope="col">What it tells us</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Minutes needed with each method</td>
+              <td>Whether SFA saves effort</td>
+            </tr>
+            <tr>
+              <td>Trust in the total, from 1 to 5</td>
+              <td>Whether checking the balance helps</td>
+            </tr>
+            <tr>
+              <td>Whether they would follow one recommendation, and why</td>
+              <td>Whether the explanation is useful</td>
+            </tr>
+            <tr>
+              <td>Whether they would pay 19.99 RON a month</td>
+              <td>Input for M8; an answer is not a sale</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <!-- TODO after 8 January: replace the "Planned" label, add the number of participants, the results and what changed. -->
+      <div class="m2-callout m2-caution">
+        <p><strong>Not proven yet:</strong> we know the totals are correct on the statements we tried. We do not know yet
+          whether SFA is faster than what people already do, or whether they would keep using it.</p>
+      </div>
+    </section>
+    <!-- END M7 -->
     <footer>
       <span>Smart Finance Advisor · Software Engineering Fiki</span>
       <a href="#overview">Back to overview ↑</a>
